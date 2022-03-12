@@ -4,13 +4,13 @@ Welcome to the newSite-v3 wiki!
 
 Sites AddressForAll disponíveis, e respectivas fontes, quando houverem:
 
-* Batista, template  HTML e CSS mais limpos https://elpbatista.github.io/pdv2/examples/
+* ***template* Batista**,   HTML e CSS mais limpos, https://elpbatista.github.io/pdv2/examples/
    - https://github.com/elpbatista/pdv2
 
-* http://addressForAll.org
+* site **Corrente** http://addressForAll.org
    - https://github.com/AddressForAll/old-site-v1
 
-* http://teste.addressForAll.org
+* tentativa frustrada **v2**, http://teste.addressForAll.org
    - **Figma**: pedir pro Thierry.
    - Primeiro rascunhho de React, https://github.com/AddressForAll/newSite-v2-LIXO
    - Primeiro rascunho de conversão do Figma, https://github.com/AddressForAll/newSite-v0-LIXO
