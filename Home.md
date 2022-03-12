@@ -10,8 +10,8 @@ Sites AddressForAll disponíveis, e respectivas fontes, quando houverem:
 * site **Corrente** http://addressForAll.org
    - https://github.com/AddressForAll/site-v1
 
-* tentativa frustrada **v2**, http://teste.addressForAll.org
-   - **Figma**: pedir pro Thierry.
+* tentativa frustrada **v0.2**, http://teste.addressForAll.org
+   - **Figma**: pedir pro Thierry. Prototipação (*wireframe*) do conteúdo e sua distribuição. 
    - Primeiro rascunhho de React, https://github.com/AddressForAll/newSite-v0.2-LIXO
    - Primeiro rascunho de conversão do Figma, https://github.com/AddressForAll/newSite-v0.0-LIXO
 
