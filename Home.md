@@ -4,6 +4,9 @@ Welcome to the newSite-v3 wiki!
 
 Sites AddressForAll disponíveis, e respectivas fontes, quando houverem:
 
+* Batista, template  HTML e CSS mais limpos https://elpbatista.github.io/pdv2/examples/
+   - https://github.com/elpbatista/pdv2
+
 * http://addressForAll.org
    - https://github.com/AddressForAll/old-site-v1
 
