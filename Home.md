@@ -7,7 +7,7 @@ Sites AddressForAll disponíveis, e respectivas fontes, quando houverem:
 * ***template* Batista**,   HTML e CSS mais limpos, https://elpbatista.github.io/pdv2/examples/
    - https://github.com/elpbatista/pdv2
 
-* site **Corrente** http://addressForAll.org
+* site **Corrente** (versão 1) http://addressForAll.org
    - https://github.com/AddressForAll/site-v1
 
 * tentativa frustrada **v0.2**, http://teste.addressForAll.org
