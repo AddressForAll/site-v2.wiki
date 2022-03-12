@@ -17,10 +17,18 @@ Sites AddressForAll disponíveis, e respectivas fontes, quando houverem:
 
 * ...
 
+Materiais: 
+* assets do git do site Corrente: logos antigos, etc.
+
+* assets e documentação *template* Batista: modelos de SVG e cia.
+ 
+* Novo Logo, etc. em [neste Sharepoint thierry_addressforall_org/EveRtTmxiyJFtj](https://addressforall-my.sharepoint.com/:f:/g/personal/thierry_addressforall_org/EveRtTmxiyJFtj7Yowkts48BrhtXYxq-CK5irxfad7zwNA?e=LW8Goa).
+
 Componentes de exemplo:
 
 * http://addressforall.org/teste2/
    - https://github.com/digital-guard/preservDataViz
    - [make generate_pages](https://github.com/digital-guard/preserv/blob/main/src/makefile#L176) (.. onde mais Claiton documentou?)
+* ...
 
 
