@@ -8,12 +8,12 @@ Sites AddressForAll disponíveis, e respectivas fontes, quando houverem:
    - https://github.com/elpbatista/pdv2
 
 * site **Corrente** http://addressForAll.org
-   - https://github.com/AddressForAll/old-site-v1
+   - https://github.com/AddressForAll/site-v1
 
 * tentativa frustrada **v2**, http://teste.addressForAll.org
    - **Figma**: pedir pro Thierry.
-   - Primeiro rascunhho de React, https://github.com/AddressForAll/newSite-v2-LIXO
-   - Primeiro rascunho de conversão do Figma, https://github.com/AddressForAll/newSite-v0-LIXO
+   - Primeiro rascunhho de React, https://github.com/AddressForAll/newSite-v0.2-LIXO
+   - Primeiro rascunho de conversão do Figma, https://github.com/AddressForAll/newSite-v0.0-LIXO
 
 * ...
 
