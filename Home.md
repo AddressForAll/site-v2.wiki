@@ -11,7 +11,8 @@ Sites AddressForAll disponíveis, e respectivas fontes, quando houverem:
    - https://github.com/AddressForAll/site-v1
 
 * tentativa frustrada **v0.2**, http://teste.addressForAll.org
-   - **Figma**: pedir pro Thierry. Prototipação (*wireframe*) do conteúdo e sua distribuição. 
+   - **FIGMA**: pedir pro Thierry. Prototipação (*wireframe*) do conteúdo e sua distribuição. <br/> Esta em https://www.figma.com/files/recent?fuid=969362987840116767  <br/>Ver também arquivo [Figma.zip](https://github.com/AddressForAll/newSite-v0.0-LIXO/raw/main/_siteDocs/Figma.zip) contendo a versão PDF da especificação [Figma](https://en.wikipedia.org/wiki/Figma_(software)) original do site. Tentar https://www.figma.com/files/recent?fuid=969362987840116767
+
    - Primeiro rascunhho de React, https://github.com/AddressForAll/newSite-v0.2-LIXO
    - Primeiro rascunho de conversão do Figma, https://github.com/AddressForAll/newSite-v0.0-LIXO
 
