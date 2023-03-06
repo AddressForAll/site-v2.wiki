@@ -1,4 +1,6 @@
-https://stackoverflow.com/a/8771896/287948
+Baseada em
+* https://wiki.addressforall.org/doc/Manuten%C3%A7%C3%A3o
+* https://stackoverflow.com/a/8771896/287948
 
 ## Extensões para instalar
 ...
