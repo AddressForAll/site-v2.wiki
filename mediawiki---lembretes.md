@@ -19,6 +19,7 @@ $wgArticlePath = "/doc/$1";
 $wgUsePathInfo = true;
 
 ```
+Referencia: https://www.mediawiki.org/wiki/Manual:Short_URL
 ## Extensões para instalar
 ...
 
